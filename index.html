@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kick360 - Smart Soccer Ball</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: #020617;
+    }
+
+    header h1 {
+      color: #22c55e;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #94a3b8;
+    }
+
+    .cta {
+      margin-top: 20px;
+    }
+
+    .cta button {
+      padding: 15px 25px;
+      border: none;
+      background: #22c55e;
+      color: black;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 50px;
+    }
+
+    .feature {
+      background: #020617;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .demo {
+      text-align: center;
+      padding: 50px;
+    }
+
+    .demo img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    .signup {
+      text-align: center;
+      padding: 50px;
+      background: #020617;
+    }
+
+    input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 6px;
+      border: none;
+    }
+
+    .signup button {
+      padding: 10px 20px;
+      margin-left: 10px;
+      background: #22c55e;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kick360</h1>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#demo">Demo</a>
+    <a href="#signup">Get Notified</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Train Smarter. Kick Better.</h2>
+  <p>The world’s smartest soccer ball with real-time performance tracking.</p>
+  <div class="cta">
+    <button onclick="scrollToSignup()">Pre-Order Now</button>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="feature">
+    <h3>Speed Tracking</h3>
+    <p>Measure your kick speed instantly.</p>
+  </div>
+  <div class="feature">
+    <h3>Accuracy Analysis</h3>
+    <p>Track precision and shot placement.</p>
+  </div>
+  <div class="feature">
+    <h3>GPS Enabled</h3>
+    <p>Monitor distance and trajectory.</p>
+  </div>
+  <div class="feature">
+    <h3>Mobile App</h3>
+    <p>View stats and improve performance.</p>
+  </div>
+</section>
+
+<section id="demo" class="demo">
+  <h2>See It In Action</h2>
+  <img src="https://via.placeholder.com/300" alt="Product Demo">
+</section>
+
+<section id="signup" class="signup">
+  <h2>Get Early Access</h2>
+  <p>Sign up to be the first to try Kick360.</p>
+  <input type="email" placeholder="Enter your email">
+  <button onclick="alert('Thanks for signing up!')">Submit</button>
+</section>
+
+<footer>
+  <p>© 2026 Kick360. All rights reserved.</p>
+</footer>
+
+<script>
+  function scrollToSignup() {
+    document.getElementById("signup").scrollIntoView({ behavior: "smooth" });
+  }
+</script>
+
+</body>
+</html>
